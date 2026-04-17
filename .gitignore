@@ -31,3 +31,9 @@ vite.config.ts.timestamp-*
 
 # temp files
 *.log
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
